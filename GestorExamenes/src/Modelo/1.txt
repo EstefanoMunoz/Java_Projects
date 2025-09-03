@@ -1,0 +1,66 @@
+Paradigmas de la Programación - Java
+Examen I - Semestre 4
+VF
+En Java, una variable declarada como final puede cambiar su valor una vez asignado.
+Respuesta:b) Falso
+finalpregunta
+OM
+¿Cuál de las siguientes estructuras no permite elementos duplicados en Java?
+a) ArrayList
+b) LinkedList
+c) HashSet
+d) Vector
+Respuesta:c) HashSet
+finalpregunta
+OM
+¿Qué tipo de excepción ocurre cuando se intenta acceder a un índice fuera de los límites de un arreglo?
+a) IndexOutOfBoundsException
+b) NullPointerException
+c) IOException
+d) ArrayStoreException
+Respuesta:a) IndexOutOfBoundsException
+finalpregunta
+VF
+El operador == en Java siempre compara el contenido de dos objetos.
+Respuesta:b) Falso
+finalpregunta
+OM
+¿Qué palabra clave se utiliza en Java para heredar una clase?
+a) import
+b) class
+c) extends
+d) instanceof
+Respuesta:c) extends
+finalpregunta
+VF
+Un método static en Java puede acceder directamente a variables de instancia de su clase.
+Respuesta:b) Falso
+finalpregunta
+OM
+¿Cuál es la interfaz funcional usada comúnmente para ejecutar una tarea sin argumentos ni retorno?
+a) Function
+b) Consumer
+c) Supplier
+d) Runnable
+Respuesta:d) Runnable
+finalpregunta
+VF
+La palabra clave this en Java se usa para referirse al objeto actual dentro de un método.
+Respuesta:a) Verdadero
+finalpregunta
+OM
+¿Cuál de las siguientes opciones representa una expresión lambda válida en Java?
+a) x -> x + 1
+b) (x) => x + 1
+c) (int x) x + 1
+d) x => x + 1
+Respuesta:a) x -> x + 1
+finalpregunta
+VF
+Las clases abstractas en Java pueden contener métodos concretos y abstractos.
+Respuesta:a) Verdadero
+finalpregunta
+VF
+En programación orientada a objetos, un método static pertenece a la clase y no a las instancias de esta.
+Respuesta:a) Verdadero
+finalpregunta

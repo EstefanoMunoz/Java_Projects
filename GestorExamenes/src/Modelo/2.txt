@@ -1,0 +1,70 @@
+Conectividad y Soluciones Moviles
+Examen II - Semestre 2
+OM
+¿Cuál de las siguientes tecnologías se utiliza comúnmente para la conectividad de corto alcance entre dispositivos móviles?
+a) LTE
+b) Wi-Fi
+c) NFC
+d) 5G
+Respuesta:c) NFC
+finalpregunta
+VF
+Una red 4G proporciona mayor velocidad y menor latencia que una red 5G.
+Respuesta:b) Falso
+finalpregunta
+OM
+¿Qué tipo de red es ideal para cubrir una zona amplia como una ciudad con conectividad móvil?
+a) LAN
+b) PAN
+c) MAN
+d) NFC
+Respuesta:c) MAN
+finalpregunta
+VF
+Bluetooth es una tecnología de red de área personal (PAN).
+Respuesta:a) Verdadero
+finalpregunta
+OM
+¿Cuál de las siguientes es una ventaja principal de las soluciones móviles en la empresa?
+a) Consumen mucha batería
+b) Aumentan la movilidad y productividad
+c) Son difíciles de mantener
+d) Requieren redes cableadas
+Respuesta:b) Aumentan la movilidad y productividad
+finalpregunta
+VF
+Las aplicaciones móviles híbridas se desarrollan una vez y funcionan tanto en Android como en iOS.
+Respuesta:a) Verdadero
+finalpregunta
+OM
+¿Cuál es una función esencial de una VPN en conectividad móvil?
+a) Aumentar la velocidad del internet
+b) Limitar el acceso a redes sociales
+c) Crear una conexión segura y cifrada
+d) Compartir datos entre apps
+Respuesta:c) Crear una conexión segura y cifrada
+finalpregunta
+VF
+El roaming permite a un dispositivo móvil mantenerse conectado a internet mientras cambia de región o país.
+Respuesta:a) Verdadero
+finalpregunta
+OM
+¿Qué protocolo se usa típicamente para enviar correos electrónicos desde un dispositivo móvil?
+a) FTP
+b) HTTP
+c) SMTP
+d) TCP
+Respuesta:c) SMTP
+finalpregunta
+VF
+Una red Wi-Fi pública es siempre segura si tiene contraseña.
+Respuesta:b) Falso
+finalpregunta
+OM
+¿Cuál de estas tecnologías permite una conexión directa entre dos dispositivos sin necesidad de una red intermedia?
+a) Wi-Fi
+b) Bluetooth
+c) 4G
+d) Ethernet
+Respuesta:b) Bluetooth
+finalpregunta
